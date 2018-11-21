@@ -7,7 +7,7 @@
 * It is configured in the file _/boot/grub/menu.1st_
 
 **What are runlevels?**
-*Runlevels are numbered from 0 to 6 and they are assigned a set of services that should be active.
+* Runlevels are numbered from 0 to 6 and they are assigned a set of services that should be active.
 When booted Linux enters a predetermined runlevel, which can be set.
 * 0- is a transitional runlevel, it shifts the computer from one state to another, like shutting down a system or computer
 * 1, s, S- Single user mode, typically used for low-level system maintenance 
