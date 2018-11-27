@@ -8,4 +8,6 @@ Below is information on how to use this script to get information on your user.
 2) To run the file 
 * bash whereami.sh 
 
+This file will give you information on the users: directory location, username, userID, root privileges, and current running processes.    
+
 Link to the file [whereami.sh](https://github.com/sunshinejen/itc-136/blob/master/whereami.sh)
