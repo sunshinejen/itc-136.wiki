@@ -1,0 +1,11 @@
+When you're done, write a wiki page describing how to use the script that links to the script in your github.  Submit the link to your wiki. 
+
+Below is information on how to use this script to get information on your user.
+
+1) Copy file to your user directory
+**wget https://raw.githubusercontent.com/eddymahon82/ITC136-Fall2018/master/whereami.sh **(raw path address)
+
+2) To run the file 
+bash whereami.sh 
+
+Link to the file [whereami.sh](https://github.com/sunshinejen/itc-136/blob/master/whereami.sh)
